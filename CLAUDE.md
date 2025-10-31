@@ -1,3 +1,7 @@
+# justlog
+
+A TypeScript logging library built on a composable layer architecture. Loggers are created with `createLogger()` and extended with layers using `.use()`, where each layer is a function that transforms the log context by adding fields or performing side effects like console output.
+
 # General guidelines
 
 - Prefer incremental changes over large sweeping changes.

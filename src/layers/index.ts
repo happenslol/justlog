@@ -1,3 +1,6 @@
 export { consoleOutput } from "./consoleOutput"
+export { json } from "./json"
 export { location } from "./location"
+export { pretty } from "./pretty"
+export { stderr, stdout } from "./stdio"
 export { timestamp } from "./timestamp"
